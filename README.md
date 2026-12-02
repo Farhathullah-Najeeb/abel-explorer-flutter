@@ -201,13 +201,13 @@ All unit, repository, provider, and widget tests run completely offline using mo
 
 ## 14. Screenshots & App Icon
 
-| App Icon | Splash Screen | Product Listing | Categories Filter |
+| App Icon | Splash Screen | Product Listing | Product Details |
 | :---: | :---: | :---: | :---: |
-| <img src="assets/images/app_logo.png" width="120" /> | <img src="docs/screenshots/splash.jpg" width="180" /> | <img src="docs/screenshots/product_list.jpg" width="180" /> | <img src="docs/screenshots/categories.jpg" width="180" /> |
+| <img src="assets/images/app_logo.png" width="120" /> | <img src="docs/screenshots/splash.jpg" width="180" /> | <img src="docs/screenshots/product_list.jpg" width="180" /> | <img src="docs/screenshots/product_details.jpg" width="180" /> |
 
-| Saved Wishlist | Profile | Shopping Bag |
-| :---: | :---: | :---: |
-| <img src="docs/screenshots/saved.jpg" width="180" /> | <img src="docs/screenshots/profile.jpg" width="180" /> | <img src="docs/screenshots/cart.jpg" width="180" /> |
+| Categories | Saved Wishlist | Profile | Shopping Bag |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/categories.jpg" width="180" /> | <img src="docs/screenshots/saved.jpg" width="180" /> | <img src="docs/screenshots/profile.jpg" width="180" /> | <img src="docs/screenshots/cart.jpg" width="180" /> |
 
 ---
 
